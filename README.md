@@ -1,4 +1,4 @@
-# 💎 NeonNest: Family Expense Tracker
+# Family Expense Tracker
 
 A neon-styled family finance dashboard built with **Python, Streamlit, Excel, Plotly and scikit-learn**
 for Father, Mother, Son and Daughter.
